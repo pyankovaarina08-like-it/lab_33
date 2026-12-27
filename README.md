@@ -1,6 +1,8 @@
 # lab_33
-язык	score	expected
-ru	85	AUTO
-en	80	AUTO
-de	95	MANUAL
-ru	79	MANUAL
+## Тесты
+
+| № | pages | hours | quality | expected | actual | Вердикт |
+| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 1 | 21 | 1.5 | 95 | ACCEPT | ACCEPT | совпало |
+| 2 | 19 | 2 | 94 | REJECT (19/2 \= 9.5 \< 10\) | REJECT | совпало |
+| 3 | 25 | 2 | 95 | ACCEPT (12.5 \>= 10, 95 \>= 95\) | ACCEPT | совпало |
